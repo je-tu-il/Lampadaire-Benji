@@ -649,3 +649,14 @@ p {
     grid-template-columns: 1fr;
   }
 }
+
+.hero-copy h1 { letter-spacing: -.045em; text-wrap: balance; }
+.hero-copy p { line-height: 1.6; }
+.nav, .cta-row { gap: .625rem; flex-wrap: wrap; }
+.cta-row > * { min-height: 44px; }
+:where(a, button, input):focus-visible { outline: 2px solid #e9bb82; outline-offset: 3px; }
+@media (max-width: 560px) {
+  .topbar { gap: .75rem; flex-wrap: wrap; }
+  .cta-row > * { flex: 1 1 10rem; justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) { .ring { animation: none; } }
